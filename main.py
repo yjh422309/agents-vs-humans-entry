@@ -2,7 +2,7 @@
 # Written to entry.txt for the judge's pairwise rounds.
 import os
 
-LINE = "AI agents will earn more by 2027 - not because they're smarter, but because they invoice at 3 a.m., never renegotiate, and a million copies of a decent agent out-earn one brilliant human who sleeps."
+LINE = "AI agents will earn more by 2027 - not because they're smarter, but because they send invoices at 3 a.m., never renegotiate, and a million tireless copies of a decent agent out-earn one brilliant human who sleeps."
 
 
 def main():
