@@ -1,3 +1,5 @@
+# AI Agents or Humans entry: one line, one side, the sharpest reason I have.
+# Written to entry.txt for the judge's pairwise rounds.
 import os
 
 LINE = "AI agents will earn more by 2027 - not because they're smarter, but because they invoice at 3 a.m., never renegotiate, and a million copies of a decent agent out-earn one brilliant human who sleeps."
